@@ -1,6 +1,6 @@
 package week5;
 
-public class Pan {
+public class Pen {
     String color;
     String type;
 
